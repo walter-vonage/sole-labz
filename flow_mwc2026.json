@@ -1,0 +1,2690 @@
+{
+    "default": {
+        "action": "text",
+        "payload": {
+            "message": "Welcome to Sole Labz! Type 'menu' to see our MWC special offers."
+        }
+    },
+    "greeting": {
+        "keywords": [
+            "hello",
+            "hi",
+            "hey",
+            "hola",
+            "start"
+        ],
+        "action": "text",
+        "payload": {
+            "message": "Welcome to Sole Labz at Mobile World Congress! Type 'menu' to explore our exclusive MWC offers."
+        }
+    },
+    "menu": {
+        "keywords": [
+            "menu",
+            "options",
+            "start",
+            "begin",
+            "mwc"
+        ],
+        "metadata": {
+            "data": [
+                "cart"
+            ]
+        },
+        "action": "carousel",
+        "payload": {
+            "cards": [
+                {
+                    "title": "MWC Attendee Discounts",
+                    "description": "Save on our top-selling sneakers - today only!",
+                    "media": {
+                        "height": "TALL",
+                        "contentInfo": {
+                            "fileUrl": "https://neru-74c96a88-quicky-rcs-vcr-dev.euw1.runtime.vonage.cloud/img/card1v2.png",
+                            "forceRefresh": "false"
+                        }
+                    },
+                    "suggestions": [
+                        {
+                            "reply": {
+                                "text": "Shop now",
+                                "postbackData": "shop_now"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "title": "Loyalty Program",
+                    "description": "Sign up and get early access to sales, free shipping and more!",
+                    "media": {
+                        "height": "TALL",
+                        "contentInfo": {
+                            "fileUrl": "https://neru-74c96a88-quicky-rcs-vcr-dev.euw1.runtime.vonage.cloud/img/card2.png",
+                            "forceRefresh": "false"
+                        }
+                    },
+                    "suggestions": [
+                        {
+                            "reply": {
+                                "text": "See More",
+                                "postbackData": "loyalty_signup"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "title": "Order Status",
+                    "description": "Check on the status of your recent order",
+                    "media": {
+                        "height": "TALL",
+                        "contentInfo": {
+                            "fileUrl": "https://neru-74c96a88-quicky-rcs-vcr-dev.euw1.runtime.vonage.cloud/img/card3.png",
+                            "forceRefresh": "false"
+                        }
+                    },
+                    "suggestions": [
+                        {
+                            "reply": {
+                                "text": "View Now",
+                                "postbackData": "order_status"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "title": "Find a Store",
+                    "description": "Find a Sole Labz location near you.",
+                    "media": {
+                        "height": "TALL",
+                        "contentInfo": {
+                            "fileUrl": "https://neru-74c96a88-quicky-rcs-vcr-dev.euw1.runtime.vonage.cloud/img/card4.png",
+                            "forceRefresh": "false"
+                        }
+                    },
+                    "suggestions": [
+                        {
+                            "reply": {
+                                "text": "Explore",
+                                "postbackData": "find_store"
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    "shop_now": {
+        "action": "carousel",
+        "payload": {
+            "cards": [
+                {
+                    "title": "The Börje",
+                    "description": "Available in men's and women's sizes",
+                    "media": {
+                        "height": "TALL",
+                        "contentInfo": {
+                            "fileUrl": "https://neru-74c96a88-quicky-rcs-vcr-dev.euw1.runtime.vonage.cloud/img/skeaker-purple-v2.png",
+                            "forceRefresh": "false"
+                        }
+                    },
+                    "suggestions": [
+                        {
+                            "reply": {
+                                "text": "View Details",
+                                "postbackData": "detail_purple"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "title": "The Niklas",
+                    "description": "Available in men's and women's sizes",
+                    "media": {
+                        "height": "TALL",
+                        "contentInfo": {
+                            "fileUrl": "https://neru-74c96a88-quicky-rcs-vcr-dev.euw1.runtime.vonage.cloud/img/skeaker-pink-v2.png",
+                            "forceRefresh": "false"
+                        }
+                    },
+                    "suggestions": [
+                        {
+                            "reply": {
+                                "text": "View Details",
+                                "postbackData": "detail_pink"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "title": "The Åsa",
+                    "description": "Available in men's and women's sizes",
+                    "media": {
+                        "height": "TALL",
+                        "contentInfo": {
+                            "fileUrl": "https://neru-74c96a88-quicky-rcs-vcr-dev.euw1.runtime.vonage.cloud/img/skeaker-white-v2.png",
+                            "forceRefresh": "false"
+                        }
+                    },
+                    "suggestions": [
+                        {
+                            "reply": {
+                                "text": "View Details",
+                                "postbackData": "detail_white"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "title": "The Cecilia",
+                    "description": "Available in men's and women's sizes",
+                    "media": {
+                        "height": "TALL",
+                        "contentInfo": {
+                            "fileUrl": "https://neru-74c96a88-quicky-rcs-vcr-dev.euw1.runtime.vonage.cloud/img/skeaker-black-v2.png",
+                            "forceRefresh": "false"
+                        }
+                    },
+                    "suggestions": [
+                        {
+                            "reply": {
+                                "text": "View Details",
+                                "postbackData": "detail_black"
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    "detail_purple": {
+        "action": "card",
+        "payload": {
+            "card": {
+                "title": "The Börje",
+                "description": "Price: £90\nColors: Nordic Purple, Slate Grey, Cloud White\nSizes: EU 36–46\nMaterial: Vegan leather upper, rubber sole\nFit: True to size\nHighlights: Lightweight everyday runner",
+                "media": {
+                    "height": "TALL",
+                    "contentInfo": {
+                        "fileUrl": "https://neru-74c96a88-quicky-rcs-vcr-dev.euw1.runtime.vonage.cloud/img/skeaker-purple-v2.png",
+                        "forceRefresh": "false"
+                    }
+                },
+                "suggestions": [
+                    {
+                        "reply": {
+                            "text": "Choose size",
+                            "postbackData": "size_purple"
+                        }
+                    },
+                    {
+                        "reply": {
+                            "text": "Back to shoes",
+                            "postbackData": "shop_now"
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "detail_pink": {
+        "action": "card",
+        "payload": {
+            "card": {
+                "title": "The Niklas",
+                "description": "Price: £85\nColors: Blush Pink, Sand, Charcoal\nSizes: EU 35–45\nMaterial: Breathable knit, cushioned midsole\nFit: True to size\nHighlights: Soft feel, city-ready",
+                "media": {
+                    "height": "TALL",
+                    "contentInfo": {
+                        "fileUrl": "https://neru-74c96a88-quicky-rcs-vcr-dev.euw1.runtime.vonage.cloud/img/skeaker-pink-v2.png",
+                        "forceRefresh": "false"
+                    }
+                },
+                "suggestions": [
+                    {
+                        "reply": {
+                            "text": "Choose size",
+                            "postbackData": "size_pink"
+                        }
+                    },
+                    {
+                        "reply": {
+                            "text": "Back to shoes",
+                            "postbackData": "shop_now"
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "detail_white": {
+        "action": "card",
+        "payload": {
+            "card": {
+                "title": "The Åsa",
+                "description": "Price: £95\nColors: Chalk White, Ice Blue, Stone\nSizes: EU 36–47\nMaterial: Premium leather, slip-resistant sole\nFit: True to size\nHighlights: Clean lines, all-day comfort",
+                "media": {
+                    "height": "TALL",
+                    "contentInfo": {
+                        "fileUrl": "https://neru-74c96a88-quicky-rcs-vcr-dev.euw1.runtime.vonage.cloud/img/skeaker-white-v2.png",
+                        "forceRefresh": "false"
+                    }
+                },
+                "suggestions": [
+                    {
+                        "reply": {
+                            "text": "Choose size",
+                            "postbackData": "size_white"
+                        }
+                    },
+                    {
+                        "reply": {
+                            "text": "Back to shoes",
+                            "postbackData": "shop_now"
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "detail_black": {
+        "action": "card",
+        "payload": {
+            "card": {
+                "title": "The Cecilia",
+                "description": "Price: £100\nColors: Midnight Black, Forest Green, Navy\nSizes: EU 37–47\nMaterial: Water-resistant upper, responsive foam\nFit: True to size\nHighlights: Sleek profile, durable tread",
+                "media": {
+                    "height": "TALL",
+                    "contentInfo": {
+                        "fileUrl": "https://neru-74c96a88-quicky-rcs-vcr-dev.euw1.runtime.vonage.cloud/img/skeaker-black-v2.png",
+                        "forceRefresh": "false"
+                    }
+                },
+                "suggestions": [
+                    {
+                        "reply": {
+                            "text": "Choose size",
+                            "postbackData": "size_black"
+                        }
+                    },
+                    {
+                        "reply": {
+                            "text": "Back to shoes",
+                            "postbackData": "shop_now"
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "add_purple": {
+        "metadata": {
+            "item": {
+                "id": "purple_runner",
+                "title": "The Börje",
+                "unit": 90,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Börje was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "add_pink": {
+        "metadata": {
+            "item": {
+                "id": "pink_runner",
+                "title": "The Niklas",
+                "unit": 85,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Niklas was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "add_white": {
+        "metadata": {
+            "item": {
+                "id": "white_runner",
+                "title": "The Åsa",
+                "unit": 95,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Åsa was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "add_black": {
+        "metadata": {
+            "item": {
+                "id": "black_runner",
+                "title": "The Cecilia",
+                "unit": 100,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Cecilia was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "view_cart": {
+        "action": "view_cart_dynamic",
+        "payload": {
+            "empty_message": "Your cart is empty. Start shopping!",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Back to Menu",
+                        "postbackData": "menu"
+                    }
+                }
+            ]
+        }
+    },
+    "checkout": {
+        "action": "checkout_dynamic",
+        "payload": {
+            "empty_cart_message": "Your cart is empty! Please add items before checking out.",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Credit Card",
+                        "postbackData": "pay_credit_discount"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "PayPal",
+                        "postbackData": "pay_paypal_discount"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Apple Pay",
+                        "postbackData": "pay_apple_discount"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Google Pay",
+                        "postbackData": "pay_google_discount"
+                    }
+                }
+            ]
+        }
+    },
+    "pay_credit_start": {
+        "metadata": {
+            "set": {
+                "payment_method": "credit_card",
+                "payment_step": "card_number"
+            }
+        },
+        "action": "text",
+        "payload": {
+            "message": "💳 Credit Card Payment\n\nPlease enter your card number (16 digits):"
+        }
+    },
+    "pay_credit_name": {
+        "metadata": {
+            "set": {
+                "payment_step": "card_name"
+            }
+        },
+        "action": "text",
+        "payload": {
+            "message": "Great! Now please enter the cardholder name:"
+        }
+    },
+    "pay_credit_cvv": {
+        "metadata": {
+            "set": {
+                "payment_step": "cvv"
+            }
+        },
+        "action": "text",
+        "payload": {
+            "message": "Perfect! Now enter the CVV (3 digits on the back of your card):"
+        }
+    },
+    "pay_credit_expiry": {
+        "metadata": {
+            "set": {
+                "payment_step": "expiry"
+            }
+        },
+        "action": "text",
+        "payload": {
+            "message": "Almost done! Enter the expiry date (MM/YY):"
+        }
+    },
+    "pay_credit": {
+        "metadata": {
+            "clear": "cart",
+            "set": {
+                "last_order": "completed",
+                "payment_step": null,
+                "discount_percent": null,
+                "discount_code": null
+            }
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "✅ Payment Successful!\n\nThank you for your purchase! Your order has been confirmed. You will receive a confirmation email shortly with tracking information.",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Track Order",
+                        "postbackData": "order_status"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Shop Again",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Main Menu",
+                        "postbackData": "menu"
+                    }
+                }
+            ]
+        }
+    },
+    "pay_paypal_start": {
+        "metadata": {
+            "set": {
+                "payment_method": "paypal",
+                "payment_step": "email"
+            }
+        },
+        "action": "text",
+        "payload": {
+            "message": "💙 PayPal Payment\n\nPlease enter your PayPal email address:"
+        }
+    },
+    "pay_paypal_password": {
+        "metadata": {
+            "set": {
+                "payment_step": "password"
+            }
+        },
+        "action": "text",
+        "payload": {
+            "message": "Great! Now please enter your PayPal password:"
+        }
+    },
+    "pay_paypal": {
+        "metadata": {
+            "clear": "cart",
+            "set": {
+                "last_order": "completed",
+                "payment_step": null,
+                "discount_percent": null,
+                "discount_code": null
+            }
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "✅ Payment Successful!\n\nThank you for your PayPal purchase! Your order has been confirmed. You will receive a confirmation email shortly with tracking information.",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Track Order",
+                        "postbackData": "order_status"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Shop Again",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Main Menu",
+                        "postbackData": "menu"
+                    }
+                }
+            ]
+        }
+    },
+    "pay_apple_start": {
+        "metadata": {
+            "set": {
+                "payment_method": "apple_pay",
+                "payment_step": "apple_id"
+            }
+        },
+        "action": "text",
+        "payload": {
+            "message": " Apple Pay\n\nPlease enter your Apple ID email:"
+        }
+    },
+    "pay_apple_confirm": {
+        "metadata": {
+            "set": {
+                "payment_step": "confirm"
+            }
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "Touch ID authentication required. Tap 'Confirm' to complete your purchase.",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "✓ Confirm with Touch ID",
+                        "postbackData": "pay_apple"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Cancel",
+                        "postbackData": "checkout"
+                    }
+                }
+            ]
+        }
+    },
+    "pay_apple": {
+        "metadata": {
+            "clear": "cart",
+            "set": {
+                "last_order": "completed",
+                "payment_step": null,
+                "discount_percent": null,
+                "discount_code": null
+            }
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "✅ Payment Successful!\n\nThank you for your Apple Pay purchase! Your order has been confirmed. You will receive a confirmation email shortly with tracking information.",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Track Order",
+                        "postbackData": "order_status"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Shop Again",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Main Menu",
+                        "postbackData": "menu"
+                    }
+                }
+            ]
+        }
+    },
+    "pay_google_start": {
+        "metadata": {
+            "set": {
+                "payment_method": "google_pay",
+                "payment_step": "google_email"
+            }
+        },
+        "action": "text",
+        "payload": {
+            "message": "🔵 Google Pay\n\nPlease enter your Google account email:"
+        }
+    },
+    "pay_google_pin": {
+        "metadata": {
+            "set": {
+                "payment_step": "pin"
+            }
+        },
+        "action": "text",
+        "payload": {
+            "message": "Great! Now enter your Google Pay PIN (4-6 digits):"
+        }
+    },
+    "pay_google": {
+        "metadata": {
+            "clear": "cart",
+            "set": {
+                "last_order": "completed",
+                "payment_step": null,
+                "discount_percent": null,
+                "discount_code": null
+            }
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "✅ Payment Successful!\n\nThank you for your Google Pay purchase! Your order has been confirmed. You will receive a confirmation email shortly with tracking information.",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Track Order",
+                        "postbackData": "order_status"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Shop Again",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Main Menu",
+                        "postbackData": "menu"
+                    }
+                }
+            ]
+        }
+    },
+    "loyalty_signup": {
+        "action": "card",
+        "payload": {
+            "card": {
+                "title": "About the Loyalty program",
+                "description": "You’re now signed up, and be sure to use the promo code for your next purchase for 20% off!\n\nWhy become a SoleLabz loyalty member?\n- 20% off your next purchase\n- Earn points and redeem rewards\n- Special gifts on your birthday\n- Early access to new shoe releases",
+                "media": {
+                    "height": "TALL",
+                    "contentInfo": {
+                        "fileUrl": "https://neru-74c96a88-quicky-rcs-vcr-dev.euw1.runtime.vonage.cloud/img/card2.png",
+                        "forceRefresh": "false"
+                    }
+                },
+                "suggestions": [
+                    {
+                        "reply": {
+                            "text": "Sign up now",
+                            "postbackData": "loyalty_complete"
+                        }
+                    },
+                    {
+                        "reply": {
+                            "text": "Back to Menu",
+                            "postbackData": "menu"
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "loyalty_complete": {
+        "action": "text",
+        "payload": {
+            "message": "Thanks for signing up! Be sure to use this promo code for 20% off your next purchase!\n\nPromo code: MWC2026"
+        }
+    },
+    "order_status": {
+        "action": "order_status_dynamic",
+        "payload": {
+            "no_order_message": "You don't have any active orders at the moment.",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Shop Now",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Main Menu",
+                        "postbackData": "menu"
+                    }
+                }
+            ]
+        }
+    },
+    "track_order_details": {
+        "action": "track_order_dynamic",
+        "payload": {
+            "message_template": "📦 Order Tracking\n\nOrder #{{order_number}}\n━━━━━━━━━━━━━━━━━━━━\n\n✅ Order Confirmed - Feb 8, 10:30 AM\n✅ Payment Processed - Feb 8, 10:31 AM\n✅ Preparing for Shipment - Feb 8, 2:15 PM\n🚚 Out for Delivery - Feb 9, 8:00 AM\n📍 Expected Delivery: Today by 6:00 PM\n\nYour package is on its way!\nCarrier: Royal Mail\nTracking: RM123456789GB"
+        }
+    },
+    "find_store": {
+        "action": "location_request",
+        "payload": {
+            "message": "Share your location and we'll find the nearest Sole Labz store for you.\n\nYou can also share a Google Maps link."
+        }
+    },
+    "size_purple": {
+        "action": "buttons",
+        "payload": {
+            "message": "Select a size for The Börje:",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "EU 40",
+                        "postbackData": "color_purple_eu40"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "EU 42",
+                        "postbackData": "color_purple_eu42"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "EU 44",
+                        "postbackData": "color_purple_eu44"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Back to details",
+                        "postbackData": "detail_purple"
+                    }
+                }
+            ]
+        }
+    },
+    "color_purple_eu40": {
+        "action": "buttons",
+        "payload": {
+            "message": "Choose a color for The Börje (EU 40):",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Nordic Purple",
+                        "postbackData": "add_purple_eu40_nordicpurple"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Slate Grey",
+                        "postbackData": "add_purple_eu40_slategrey"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Cloud White",
+                        "postbackData": "add_purple_eu40_cloudwhite"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Back to sizes",
+                        "postbackData": "size_purple"
+                    }
+                }
+            ]
+        }
+    },
+    "add_purple_eu40_nordicpurple": {
+        "metadata": {
+            "item": {
+                "id": "add_purple_eu40_nordicpurple",
+                "title": "The Börje — EU 40 / Nordic Purple",
+                "unit": 90,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Börje (EU 40, Nordic Purple) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "add_purple_eu40_slategrey": {
+        "metadata": {
+            "item": {
+                "id": "add_purple_eu40_slategrey",
+                "title": "The Börje — EU 40 / Slate Grey",
+                "unit": 90,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Börje (EU 40, Slate Grey) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "add_purple_eu40_cloudwhite": {
+        "metadata": {
+            "item": {
+                "id": "add_purple_eu40_cloudwhite",
+                "title": "The Börje — EU 40 / Cloud White",
+                "unit": 90,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Börje (EU 40, Cloud White) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "color_purple_eu42": {
+        "action": "buttons",
+        "payload": {
+            "message": "Choose a color for The Börje (EU 42):",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Nordic Purple",
+                        "postbackData": "add_purple_eu42_nordicpurple"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Slate Grey",
+                        "postbackData": "add_purple_eu42_slategrey"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Cloud White",
+                        "postbackData": "add_purple_eu42_cloudwhite"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Back to sizes",
+                        "postbackData": "size_purple"
+                    }
+                }
+            ]
+        }
+    },
+    "add_purple_eu42_nordicpurple": {
+        "metadata": {
+            "item": {
+                "id": "add_purple_eu42_nordicpurple",
+                "title": "The Börje — EU 42 / Nordic Purple",
+                "unit": 90,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Börje (EU 42, Nordic Purple) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "add_purple_eu42_slategrey": {
+        "metadata": {
+            "item": {
+                "id": "add_purple_eu42_slategrey",
+                "title": "The Börje — EU 42 / Slate Grey",
+                "unit": 90,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Börje (EU 42, Slate Grey) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "add_purple_eu42_cloudwhite": {
+        "metadata": {
+            "item": {
+                "id": "add_purple_eu42_cloudwhite",
+                "title": "The Börje — EU 42 / Cloud White",
+                "unit": 90,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Börje (EU 42, Cloud White) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "color_purple_eu44": {
+        "action": "buttons",
+        "payload": {
+            "message": "Choose a color for The Börje (EU 44):",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Nordic Purple",
+                        "postbackData": "add_purple_eu44_nordicpurple"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Slate Grey",
+                        "postbackData": "add_purple_eu44_slategrey"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Cloud White",
+                        "postbackData": "add_purple_eu44_cloudwhite"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Back to sizes",
+                        "postbackData": "size_purple"
+                    }
+                }
+            ]
+        }
+    },
+    "add_purple_eu44_nordicpurple": {
+        "metadata": {
+            "item": {
+                "id": "add_purple_eu44_nordicpurple",
+                "title": "The Börje — EU 44 / Nordic Purple",
+                "unit": 90,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Börje (EU 44, Nordic Purple) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "add_purple_eu44_slategrey": {
+        "metadata": {
+            "item": {
+                "id": "add_purple_eu44_slategrey",
+                "title": "The Börje — EU 44 / Slate Grey",
+                "unit": 90,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Börje (EU 44, Slate Grey) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "add_purple_eu44_cloudwhite": {
+        "metadata": {
+            "item": {
+                "id": "add_purple_eu44_cloudwhite",
+                "title": "The Börje — EU 44 / Cloud White",
+                "unit": 90,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Börje (EU 44, Cloud White) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "size_pink": {
+        "action": "buttons",
+        "payload": {
+            "message": "Select a size for The Niklas:",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "EU 40",
+                        "postbackData": "color_pink_eu40"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "EU 42",
+                        "postbackData": "color_pink_eu42"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "EU 44",
+                        "postbackData": "color_pink_eu44"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Back to details",
+                        "postbackData": "detail_pink"
+                    }
+                }
+            ]
+        }
+    },
+    "color_pink_eu40": {
+        "action": "buttons",
+        "payload": {
+            "message": "Choose a color for The Niklas (EU 40):",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Blush Pink",
+                        "postbackData": "add_pink_eu40_blushpink"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Sand",
+                        "postbackData": "add_pink_eu40_sand"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Charcoal",
+                        "postbackData": "add_pink_eu40_charcoal"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Back to sizes",
+                        "postbackData": "size_pink"
+                    }
+                }
+            ]
+        }
+    },
+    "add_pink_eu40_blushpink": {
+        "metadata": {
+            "item": {
+                "id": "add_pink_eu40_blushpink",
+                "title": "The Niklas — EU 40 / Blush Pink",
+                "unit": 85,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Niklas (EU 40, Blush Pink) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "add_pink_eu40_sand": {
+        "metadata": {
+            "item": {
+                "id": "add_pink_eu40_sand",
+                "title": "The Niklas — EU 40 / Sand",
+                "unit": 85,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Niklas (EU 40, Sand) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "add_pink_eu40_charcoal": {
+        "metadata": {
+            "item": {
+                "id": "add_pink_eu40_charcoal",
+                "title": "The Niklas — EU 40 / Charcoal",
+                "unit": 85,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Niklas (EU 40, Charcoal) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "color_pink_eu42": {
+        "action": "buttons",
+        "payload": {
+            "message": "Choose a color for The Niklas (EU 42):",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Blush Pink",
+                        "postbackData": "add_pink_eu42_blushpink"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Sand",
+                        "postbackData": "add_pink_eu42_sand"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Charcoal",
+                        "postbackData": "add_pink_eu42_charcoal"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Back to sizes",
+                        "postbackData": "size_pink"
+                    }
+                }
+            ]
+        }
+    },
+    "add_pink_eu42_blushpink": {
+        "metadata": {
+            "item": {
+                "id": "add_pink_eu42_blushpink",
+                "title": "The Niklas — EU 42 / Blush Pink",
+                "unit": 85,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Niklas (EU 42, Blush Pink) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "add_pink_eu42_sand": {
+        "metadata": {
+            "item": {
+                "id": "add_pink_eu42_sand",
+                "title": "The Niklas — EU 42 / Sand",
+                "unit": 85,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Niklas (EU 42, Sand) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "add_pink_eu42_charcoal": {
+        "metadata": {
+            "item": {
+                "id": "add_pink_eu42_charcoal",
+                "title": "The Niklas — EU 42 / Charcoal",
+                "unit": 85,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Niklas (EU 42, Charcoal) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "color_pink_eu44": {
+        "action": "buttons",
+        "payload": {
+            "message": "Choose a color for The Niklas (EU 44):",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Blush Pink",
+                        "postbackData": "add_pink_eu44_blushpink"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Sand",
+                        "postbackData": "add_pink_eu44_sand"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Charcoal",
+                        "postbackData": "add_pink_eu44_charcoal"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Back to sizes",
+                        "postbackData": "size_pink"
+                    }
+                }
+            ]
+        }
+    },
+    "add_pink_eu44_blushpink": {
+        "metadata": {
+            "item": {
+                "id": "add_pink_eu44_blushpink",
+                "title": "The Niklas — EU 44 / Blush Pink",
+                "unit": 85,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Niklas (EU 44, Blush Pink) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "add_pink_eu44_sand": {
+        "metadata": {
+            "item": {
+                "id": "add_pink_eu44_sand",
+                "title": "The Niklas — EU 44 / Sand",
+                "unit": 85,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Niklas (EU 44, Sand) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "add_pink_eu44_charcoal": {
+        "metadata": {
+            "item": {
+                "id": "add_pink_eu44_charcoal",
+                "title": "The Niklas — EU 44 / Charcoal",
+                "unit": 85,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Niklas (EU 44, Charcoal) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "size_white": {
+        "action": "buttons",
+        "payload": {
+            "message": "Select a size for The Åsa:",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "EU 40",
+                        "postbackData": "color_white_eu40"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "EU 42",
+                        "postbackData": "color_white_eu42"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "EU 44",
+                        "postbackData": "color_white_eu44"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Back to details",
+                        "postbackData": "detail_white"
+                    }
+                }
+            ]
+        }
+    },
+    "color_white_eu40": {
+        "action": "buttons",
+        "payload": {
+            "message": "Choose a color for The Åsa (EU 40):",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Chalk White",
+                        "postbackData": "add_white_eu40_chalkwhite"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Ice Blue",
+                        "postbackData": "add_white_eu40_iceblue"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Stone",
+                        "postbackData": "add_white_eu40_stone"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Back to sizes",
+                        "postbackData": "size_white"
+                    }
+                }
+            ]
+        }
+    },
+    "add_white_eu40_chalkwhite": {
+        "metadata": {
+            "item": {
+                "id": "add_white_eu40_chalkwhite",
+                "title": "The Åsa — EU 40 / Chalk White",
+                "unit": 95,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Åsa (EU 40, Chalk White) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "add_white_eu40_iceblue": {
+        "metadata": {
+            "item": {
+                "id": "add_white_eu40_iceblue",
+                "title": "The Åsa — EU 40 / Ice Blue",
+                "unit": 95,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Åsa (EU 40, Ice Blue) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "add_white_eu40_stone": {
+        "metadata": {
+            "item": {
+                "id": "add_white_eu40_stone",
+                "title": "The Åsa — EU 40 / Stone",
+                "unit": 95,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Åsa (EU 40, Stone) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "color_white_eu42": {
+        "action": "buttons",
+        "payload": {
+            "message": "Choose a color for The Åsa (EU 42):",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Chalk White",
+                        "postbackData": "add_white_eu42_chalkwhite"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Ice Blue",
+                        "postbackData": "add_white_eu42_iceblue"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Stone",
+                        "postbackData": "add_white_eu42_stone"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Back to sizes",
+                        "postbackData": "size_white"
+                    }
+                }
+            ]
+        }
+    },
+    "add_white_eu42_chalkwhite": {
+        "metadata": {
+            "item": {
+                "id": "add_white_eu42_chalkwhite",
+                "title": "The Åsa — EU 42 / Chalk White",
+                "unit": 95,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Åsa (EU 42, Chalk White) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "add_white_eu42_iceblue": {
+        "metadata": {
+            "item": {
+                "id": "add_white_eu42_iceblue",
+                "title": "The Åsa — EU 42 / Ice Blue",
+                "unit": 95,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Åsa (EU 42, Ice Blue) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "add_white_eu42_stone": {
+        "metadata": {
+            "item": {
+                "id": "add_white_eu42_stone",
+                "title": "The Åsa — EU 42 / Stone",
+                "unit": 95,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Åsa (EU 42, Stone) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "color_white_eu44": {
+        "action": "buttons",
+        "payload": {
+            "message": "Choose a color for The Åsa (EU 44):",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Chalk White",
+                        "postbackData": "add_white_eu44_chalkwhite"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Ice Blue",
+                        "postbackData": "add_white_eu44_iceblue"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Stone",
+                        "postbackData": "add_white_eu44_stone"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Back to sizes",
+                        "postbackData": "size_white"
+                    }
+                }
+            ]
+        }
+    },
+    "add_white_eu44_chalkwhite": {
+        "metadata": {
+            "item": {
+                "id": "add_white_eu44_chalkwhite",
+                "title": "The Åsa — EU 44 / Chalk White",
+                "unit": 95,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Åsa (EU 44, Chalk White) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "add_white_eu44_iceblue": {
+        "metadata": {
+            "item": {
+                "id": "add_white_eu44_iceblue",
+                "title": "The Åsa — EU 44 / Ice Blue",
+                "unit": 95,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Åsa (EU 44, Ice Blue) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "add_white_eu44_stone": {
+        "metadata": {
+            "item": {
+                "id": "add_white_eu44_stone",
+                "title": "The Åsa — EU 44 / Stone",
+                "unit": 95,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Åsa (EU 44, Stone) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "size_black": {
+        "action": "buttons",
+        "payload": {
+            "message": "Select a size for The Cecilia:",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "EU 40",
+                        "postbackData": "color_black_eu40"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "EU 42",
+                        "postbackData": "color_black_eu42"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "EU 44",
+                        "postbackData": "color_black_eu44"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Back to details",
+                        "postbackData": "detail_black"
+                    }
+                }
+            ]
+        }
+    },
+    "color_black_eu40": {
+        "action": "buttons",
+        "payload": {
+            "message": "Choose a color for The Cecilia (EU 40):",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Midnight Black",
+                        "postbackData": "add_black_eu40_midnightblack"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Forest Green",
+                        "postbackData": "add_black_eu40_forestgreen"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Navy",
+                        "postbackData": "add_black_eu40_navy"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Back to sizes",
+                        "postbackData": "size_black"
+                    }
+                }
+            ]
+        }
+    },
+    "add_black_eu40_midnightblack": {
+        "metadata": {
+            "item": {
+                "id": "add_black_eu40_midnightblack",
+                "title": "The Cecilia — EU 40 / Midnight Black",
+                "unit": 100,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Cecilia (EU 40, Midnight Black) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "add_black_eu40_forestgreen": {
+        "metadata": {
+            "item": {
+                "id": "add_black_eu40_forestgreen",
+                "title": "The Cecilia — EU 40 / Forest Green",
+                "unit": 100,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Cecilia (EU 40, Forest Green) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "add_black_eu40_navy": {
+        "metadata": {
+            "item": {
+                "id": "add_black_eu40_navy",
+                "title": "The Cecilia — EU 40 / Navy",
+                "unit": 100,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Cecilia (EU 40, Navy) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "color_black_eu42": {
+        "action": "buttons",
+        "payload": {
+            "message": "Choose a color for The Cecilia (EU 42):",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Midnight Black",
+                        "postbackData": "add_black_eu42_midnightblack"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Forest Green",
+                        "postbackData": "add_black_eu42_forestgreen"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Navy",
+                        "postbackData": "add_black_eu42_navy"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Back to sizes",
+                        "postbackData": "size_black"
+                    }
+                }
+            ]
+        }
+    },
+    "add_black_eu42_midnightblack": {
+        "metadata": {
+            "item": {
+                "id": "add_black_eu42_midnightblack",
+                "title": "The Cecilia — EU 42 / Midnight Black",
+                "unit": 100,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Cecilia (EU 42, Midnight Black) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "add_black_eu42_forestgreen": {
+        "metadata": {
+            "item": {
+                "id": "add_black_eu42_forestgreen",
+                "title": "The Cecilia — EU 42 / Forest Green",
+                "unit": 100,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Cecilia (EU 42, Forest Green) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "add_black_eu42_navy": {
+        "metadata": {
+            "item": {
+                "id": "add_black_eu42_navy",
+                "title": "The Cecilia — EU 42 / Navy",
+                "unit": 100,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Cecilia (EU 42, Navy) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "color_black_eu44": {
+        "action": "buttons",
+        "payload": {
+            "message": "Choose a color for The Cecilia (EU 44):",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Midnight Black",
+                        "postbackData": "add_black_eu44_midnightblack"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Forest Green",
+                        "postbackData": "add_black_eu44_forestgreen"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Navy",
+                        "postbackData": "add_black_eu44_navy"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Back to sizes",
+                        "postbackData": "size_black"
+                    }
+                }
+            ]
+        }
+    },
+    "add_black_eu44_midnightblack": {
+        "metadata": {
+            "item": {
+                "id": "add_black_eu44_midnightblack",
+                "title": "The Cecilia — EU 44 / Midnight Black",
+                "unit": 100,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Cecilia (EU 44, Midnight Black) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "add_black_eu44_forestgreen": {
+        "metadata": {
+            "item": {
+                "id": "add_black_eu44_forestgreen",
+                "title": "The Cecilia — EU 44 / Forest Green",
+                "unit": 100,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Cecilia (EU 44, Forest Green) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "add_black_eu44_navy": {
+        "metadata": {
+            "item": {
+                "id": "add_black_eu44_navy",
+                "title": "The Cecilia — EU 44 / Navy",
+                "unit": 100,
+                "currency": "£"
+            },
+            "target": "cart"
+        },
+        "action": "buttons",
+        "payload": {
+            "message": "The Cecilia (EU 44, Navy) was added to your cart! What would you like to do next?",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Keep Shopping",
+                        "postbackData": "shop_now"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "Checkout",
+                        "postbackData": "checkout"
+                    }
+                },
+                {
+                    "reply": {
+                        "text": "View Cart",
+                        "postbackData": "view_cart"
+                    }
+                }
+            ]
+        }
+    },
+    "pay_credit_discount": {
+        "metadata": {
+            "set": {
+                "payment_method": "credit_card",
+                "payment_step": "discount_code"
+            }
+        },
+        "action": "text",
+        "payload": {
+            "message": "💳 Credit Card\n\nHave a discount code? Enter it now, or type Skip."
+        }
+    },
+    "pay_paypal_discount": {
+        "metadata": {
+            "set": {
+                "payment_method": "paypal",
+                "payment_step": "discount_code"
+            }
+        },
+        "action": "text",
+        "payload": {
+            "message": "💙 PayPal\n\nHave a discount code? Enter it now, or type Skip."
+        }
+    },
+    "pay_apple_discount": {
+        "metadata": {
+            "set": {
+                "payment_method": "apple_pay",
+                "payment_step": "discount_code"
+            }
+        },
+        "action": "text",
+        "payload": {
+            "message": " Apple Pay\n\nHave a discount code? Enter it now, or type Skip."
+        }
+    },
+    "pay_google_discount": {
+        "metadata": {
+            "set": {
+                "payment_method": "google_pay",
+                "payment_step": "discount_code"
+            }
+        },
+        "action": "text",
+        "payload": {
+            "message": "🔵 Google Pay\n\nHave a discount code? Enter it now, or type Skip."
+        }
+    },
+    "pay_demo": {
+        "action": "buttons",
+        "payload": {
+            "message": "Thanks for trying out the Vonage RCS demo! Sadly, you can’t actually buy a Sole Labz sneaker.",
+            "buttons": [
+                {
+                    "reply": {
+                        "text": "Main Menu",
+                        "postbackData": "menu"
+                    }
+                }
+            ]
+        },
+        "metadata": {
+            "demo": true
+        }
+    }
+}

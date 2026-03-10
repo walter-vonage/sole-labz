@@ -1,0 +1,206 @@
+{
+    "default": {
+      "action": "text",
+      "payload": {
+        "message": "Sorry, I didn't understand that. Type 'menu' to see options."
+      }
+    },
+    "greeting": {
+      "keywords": ["hello", "hi", "hey", "hola"],
+      "action": "buttons",
+      "payload": {
+        "message": "Hello! Welcome to our service. How can I help you today?",
+        "buttons": [
+          {
+            "reply": {
+              "text": "Main Menu",
+              "postbackData": "intro"
+            }
+          },
+          {
+            "reply": {
+              "text": "Contact Us",
+              "postbackData": "contact"
+            }
+          }
+        ]
+      }
+    },
+    "intro": {
+      "keywords": ["menu", "main menu", "options", "start"],
+      "action": "carousel",
+      "payload": {
+        "cards": [
+          {
+            "title": "Our Products",
+            "description": "Browse our amazing product catalog",
+            "media": {
+              "height": "MEDIUM",
+              "contentInfo": {
+                "fileUrl": "https://example.com/products.jpg",
+                "forceRefresh": "false"
+              }
+            },
+            "suggestions": [
+              {
+                "reply": {
+                  "text": "View Products",
+                  "postbackData": "products"
+                }
+              }
+            ]
+          },
+          {
+            "title": "Customer Support",
+            "description": "Get help with your questions",
+            "media": {
+              "height": "MEDIUM",
+              "contentInfo": {
+                "fileUrl": "https://example.com/support.jpg",
+                "forceRefresh": "false"
+              }
+            },
+            "suggestions": [
+              {
+                "reply": {
+                  "text": "Get Support",
+                  "postbackData": "support"
+                }
+              }
+            ]
+          },
+          {
+            "title": "About Us",
+            "description": "Learn more about our company",
+            "media": {
+              "height": "MEDIUM",
+              "contentInfo": {
+                "fileUrl": "https://example.com/about.jpg",
+                "forceRefresh": "false"
+              }
+            },
+            "suggestions": [
+              {
+                "reply": {
+                  "text": "Learn More",
+                  "postbackData": "about"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "contact": {
+      "action": "buttons",
+      "payload": {
+        "message": "Thanks for contacting us! Let me give you some options:",
+        "buttons": [
+          {
+            "reply": {
+              "text": "Phone Support",
+              "postbackData": "phone_support"
+            }
+          },
+          {
+            "reply": {
+              "text": "Email Us",
+              "postbackData": "email_support"
+            }
+          },
+          {
+            "reply": {
+              "text": "Share Location",
+              "postbackData": "share_location"
+            }
+          },
+          {
+            "reply": {
+              "text": "Back to Menu",
+              "postbackData": "intro"
+            }
+          }
+        ]
+      }
+    },
+    "phone_support": {
+      "action": "text",
+      "payload": {
+        "message": "You can reach us at +1-555-0123, Monday to Friday 9am-6pm EST."
+      }
+    },
+    "email_support": {
+      "action": "text",
+      "payload": {
+        "message": "Send us an email at support@example.com and we'll get back to you within 24 hours."
+      }
+    },
+    "share_location": {
+      "action": "location_request",
+      "payload": {
+        "message": "Please share your location so we can find the nearest store for you."
+      }
+    },
+    "products": {
+      "action": "card",
+      "payload": {
+        "card": {
+          "title": "Featured Product",
+          "description": "Check out our best-selling item this month!",
+          "media": {
+            "height": "MEDIUM",
+            "contentInfo": {
+              "fileUrl": "https://example.com/featured.jpg",
+              "forceRefresh": "false"
+            }
+          },
+          "suggestions": [
+            {
+              "reply": {
+                "text": "Buy Now",
+                "postbackData": "buy_product"
+              }
+            },
+            {
+              "reply": {
+                "text": "More Info",
+                "postbackData": "product_info"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "support": {
+      "action": "buttons",
+      "payload": {
+        "message": "How can we help you?",
+        "buttons": [
+          {
+            "reply": {
+              "text": "Track Order",
+              "postbackData": "track_order"
+            }
+          },
+          {
+            "reply": {
+              "text": "Return Item",
+              "postbackData": "return_item"
+            }
+          },
+          {
+            "reply": {
+              "text": "FAQ",
+              "postbackData": "faq"
+            }
+          }
+        ]
+      }
+    },
+    "about": {
+      "action": "text",
+      "payload": {
+        "message": "We're a company dedicated to providing excellent service and quality products. Founded in 2020, we've served over 10,000 happy customers!"
+      }
+    }
+  }
